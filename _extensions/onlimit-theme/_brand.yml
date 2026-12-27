@@ -32,14 +32,14 @@ defaults:
         text-align: center;
       }
 
-      // Only brand is white in navbar
-      .navbar-brand {
-        color: #ffffff;
+      // Set bottom border of top navbar
+      .navbar {
+        border-bottom: $gray-300 1px solid;
       }
 
-      // Set top border of navbar
+      // Set top border of the footer navbar
       .nav-footer {
-        border-top: 1px solid #dee2e6; // same as Bootstrap's default border color
+        border-top: $gray-300 1px solid;
       }
 
       // Make the center footer larger.
