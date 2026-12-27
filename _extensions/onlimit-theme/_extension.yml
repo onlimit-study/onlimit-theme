@@ -19,6 +19,7 @@ contributes:
       favicon: favicon/favicon.ico
       page-navigation: true
       navbar:
+        title: false
         pinned: true
         background: white
         logo: images/onlimit.png
