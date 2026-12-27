@@ -32,6 +32,11 @@ defaults:
         text-align: center;
       }
 
+      // Make the navbar logo larger (Quarto's default is 24px)
+      .navbar-logo {
+        max-height: 40px;
+      }
+
       // Set bottom border of top navbar
       .navbar {
         border-bottom: $gray-300 1px solid;
