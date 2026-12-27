@@ -9,7 +9,7 @@ color:
   palette:
     dark-blue: "#003878"
     light-blue: "#E4F2FC"
-  primary: "#003878"
+  primary: dark-blue
 
 typography:
   fonts:
