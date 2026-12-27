@@ -21,6 +21,7 @@ contributes:
       navbar:
         pinned: true
         background: white
+        logo: images/onlimit.png
         logo-alt: "ON LiMiT: Main page"
       search:
         location: navbar
