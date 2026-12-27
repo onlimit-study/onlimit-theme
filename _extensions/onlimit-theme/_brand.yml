@@ -6,7 +6,10 @@ meta:
     github: https://onlimit.org
 
 color:
-  primary: "#003878"
+  palette:
+    dark-blue: "#003878"
+    light-blue: "#E4F2FC"
+  primary: dark-blue
 
 typography:
   fonts:
