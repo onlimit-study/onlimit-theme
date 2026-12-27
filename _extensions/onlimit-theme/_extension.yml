@@ -20,7 +20,7 @@ contributes:
       page-navigation: true
       navbar:
         pinned: true
-        logo: images/onlimit-apple.png
+        background: white
         logo-alt: "ON LiMiT: Main page"
       search:
         location: navbar
