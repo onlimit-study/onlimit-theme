@@ -32,11 +32,6 @@ defaults:
         text-align: center;
       }
 
-      // Only brand is white in navbar
-      .navbar-brand {
-        color: #ffffff;
-      }
-
       // Set bottom border of top navbar
       .navbar {
         border-bottom: $gray-300 1px solid;
