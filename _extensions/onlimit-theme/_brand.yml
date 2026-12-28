@@ -9,8 +9,9 @@ meta:
 color:
   palette:
     dark-blue: "#003878"
+    medium-blue: "#0066CC"
     light-blue: "#E4F2FC"
-  primary: dark-blue
+  primary: medium-blue # Mainly used for links.
 
 typography:
   fonts:
