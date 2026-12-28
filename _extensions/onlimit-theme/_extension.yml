@@ -22,12 +22,14 @@ contributes:
         title: false
         pinned: true
         background: white
+        foreground: $brand-dark-blue # Defined in _brand.yml
         logo: images/onlimit.png
         logo-alt: "ON LiMiT: Main page"
       search:
         location: navbar
         type: textbox
       page-footer:
+        foreground: $brand-dark-blue # Defined in _brand.yml
         right:
           - text: "License: CC BY 4.0"
             href: https://creativecommons.org/licenses/by/4.0/
