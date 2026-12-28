@@ -11,6 +11,7 @@ color:
     dark-blue: "#003878"
     medium-blue: "#0066CC"
     light-blue: "#E4F2FC"
+  foreground: dark-blue # Main text colour.
   primary: medium-blue # Mainly used for links.
 
 typography:
