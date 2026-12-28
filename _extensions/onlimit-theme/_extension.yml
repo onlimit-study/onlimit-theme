@@ -29,6 +29,7 @@ contributes:
         location: navbar
         type: textbox
       page-footer:
+        background: $brand-light-blue # Defined in _brand.yml
         foreground: $brand-dark-blue # Defined in _brand.yml
         right:
           - text: "License: CC BY 4.0"
