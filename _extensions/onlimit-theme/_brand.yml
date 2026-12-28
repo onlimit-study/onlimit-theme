@@ -3,7 +3,8 @@ meta:
     full: ON LiMiT Study
     short: ON LiMiT
   link:
-    github: https://onlimit.org
+    home: https://onlimit.org
+    github: https://github.com/onlimit-study
 
 color:
   palette:
