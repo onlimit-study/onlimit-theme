@@ -58,3 +58,40 @@ defaults:
       figcaption {
         color: $gray-600;
       }
+
+      .btn {
+        font-size: 1rem;
+        font-weight: bold;
+        padding: 0.625rem 1.25rem;
+        margin: 0.5rem 0.25rem;
+        border-radius: 30px;
+      }
+
+      // Select elements with both the class btn and btn-primary.
+      // Needed to be extra specific to not be overwritten inside a title block banner.
+      .btn.btn-primary {
+        color: white;
+        background-color: $brand-dark-blue;
+        border: 1px solid $brand-dark-blue;
+      }
+
+      .btn.btn-secondary {
+        color: $brand-dark-blue;
+        background-color: $brand-light-blue;
+        border: 1px solid $brand-dark-blue;
+      }
+
+      .btn.btn-primary:hover,
+      .btn.btn-secondary:hover {
+        color: white;
+        background-color: $brand-medium-blue;
+        border: 1px solid $brand-medium-blue;
+      }
+
+      // Change colour when "active"/clicked on.
+      .btn.btn-primary:active,
+      .btn.btn-secondary:active {
+        color: white;
+        background-color: $brand-dark-blue;
+        border: 1px solid $brand-dark-blue;
+      }
