@@ -63,3 +63,8 @@ defaults:
       .nav-footer-center img {
         margin: 5px;
       }
+
+      // Make figure captions grey (Quarto's default is a lighter shade of the foreground colour, i.e., bright blue, without this rule).
+      figcaption {
+        color: $gray-600;
+      }
