@@ -48,11 +48,6 @@ defaults:
         border-bottom: $gray-300 1px solid;
       }
 
-      // Set top border of the footer navbar
-      .nav-footer {
-        border-top: $gray-300 1px solid;
-      }
-
       // Make the center footer larger.
       .nav-footer-center {
         flex-grow: 4; // take up 4x more space than siblings (left/right)
