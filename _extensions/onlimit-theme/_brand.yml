@@ -9,8 +9,10 @@ meta:
 color:
   palette:
     dark-blue: "#003878"
+    medium-blue: "#0066CC"
     light-blue: "#E4F2FC"
-  primary: dark-blue
+  foreground: dark-blue # Main text colour.
+  primary: medium-blue # Mainly used for links.
 
 typography:
   fonts:
@@ -60,4 +62,9 @@ defaults:
       // Prevent imgs from touching when they wrap on small screens
       .nav-footer-center img {
         margin: 5px;
+      }
+
+      // Make figure captions grey (Quarto's default is a lighter shade of the foreground colour, i.e., bright blue, without this rule).
+      figcaption {
+        color: $gray-600;
       }
